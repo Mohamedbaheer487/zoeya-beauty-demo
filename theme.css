@@ -1,0 +1,9 @@
+:root{--bg:#f7f2ea;--fg:#141414;--muted:#6f675c;--card:#fffdf9;--line:#e6dccb;--soft:#efe5d3;--acc:#1f4a3d;--acc-ink:#fff;--acc2:#b8913a;--navbg:rgba(247,242,234,.9);
+--hf:Italiana,Georgia,serif;--bf:Jost,system-ui,sans-serif;--hw:400;--ls:.01em;--h1:clamp(50px,7vw,104px);--h2:clamp(38px,5vw,72px);--mr:300px 300px 20px 20px;--cr:6px;--cr2:10px;--br:999px;--lr:6px;
+--sbg:#141414;--sfg:#d4b06a;--bkbg:#1f4a3d;--bkfg:#f7f2ea;--bkmut:#b9cbbf;--fmbg:#f7f2ea}
+h1,h2{line-height:1}h1 em,h2 em{font-style:normal;color:#b8913a}.kick{color:#9a7a2f;letter-spacing:.22em}
+.hero-split{background:radial-gradient(circle at 80% 20%,#efe0bf 0,transparent 45%)}.hbadge{background:#141414!important;color:#d4b06a!important}
+.strip div{font-family:Italiana,serif;font-size:34px}.strip i{color:#d4b06a;opacity:1}.card{border-radius:6px}.ci{height:360px}.cb h3{font-family:Italiana,serif;font-size:28px}
+.reels{--rc:2;max-width:720px}.book h2 em{color:#d4b06a}.pts i{background:#141414;color:#d4b06a}.btn{letter-spacing:.08em}html[lang=ar] .btn{letter-spacing:0}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:700;letter-spacing:0;text-transform:none}html[lang=ar] h1 em,html[lang=ar] h2 em{font-style:normal}
+.rl .snd{display:none}
